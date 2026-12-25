@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "three": "https://registry.npmjs.org/three/-/three-0.183.2.tgz",
+    "typescript": "https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz"
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "front": {
+    "yaw": 0,
+    "span": 29.65,
+    "w": 1760,
+    "h": 2400,
+    "ss": 2,
+    "samples": 112,
+    "res": 2048,
+    "radius": 19,
+    "at": [
+      0,
+      13.94,
+      0
+    ]
+  },
+  "three-quarter": {
+    "yaw": 35,
+    "span": 29.65,
+    "w": 1760,
+    "h": 2400,
+    "ss": 2,
+    "samples": 112,
+    "res": 2048,
+    "radius": 19,
+    "at": [
+      0,
+      13.94,
+      0
+    ]
+  },
+  "profile": {
+    "yaw": -90,
+    "span": 29.65,
+    "w": 1760,
+    "h": 2400,
+    "ss": 2,
+    "samples": 112,
+    "res": 2048,
+    "radius": 19,
+    "at": [
+      0,
+      13.94,
+      0
+    ]
+  },
+  "back": {
+    "yaw": 180,
+    "span": 29.65,
+    "w": 1760,
+    "h": 2400,
+    "ss": 2,
+    "samples": 112,
+    "res": 2048,
+    "radius": 19,
+    "at": [
+      0,
+      13.94,
+      0
+    ]
+  },
+  "curious": {
+    "face": "curious",
+    "yaw": -4,
+    "w": 1560,
+    "h": 1380,
+    "ss": 2,
+    "samples": 96,
+    "res": 1536,
+    "radius": 12,
+    "head": true,
+    "span": 16.5,
+    "at": [
+      0,
+      22.49,
+      0
+    ],
+    "eye": [
+      0,
+      0.022,
+      1
+    ]
+  },
+  "shy": {
+    "face": "shy",
+    "yaw": 14,
+    "w": 1560,
+    "h": 1380,
+    "ss": 2,
+    "samples": 96,
+    "res": 1536,
+    "radius": 12,
+    "head": true,
+    "span": 16.5,
+    "at": [
+      0,
+      22.49,
+      0
+    ],
+    "eye": [
+      0,
+      0.022,
+      1
+    ]
+  },
+  "excited": {
+    "face": "excited",
+    "yaw": 0,
+    "w": 1560,
+    "h": 1380,
+    "ss": 2,
+    "samples": 96,
+    "res": 1536,
+    "radius": 12,
+    "head": true,
+    "span": 16.5,
+    "at": [
+      0,
+      22.49,
+      0
+    ],
+    "eye": [
+      0,
+      0.022,
+      1
+    ]
+  },
+  "worried": {
+    "face": "worried",
+    "yaw": 0,
+    "w": 1560,
+    "h": 1380,
+    "ss": 2,
+    "samples": 96,
+    "res": 1536,
+    "radius": 12,
+    "head": true,
+    "span": 16.5,
+    "at": [
+      0,
+      22.49,
+      0
+    ],
+    "eye": [
+      0,
+      0.022,
+      1
+    ]
+  },
+  "steady": {
+    "face": "steady",
+    "yaw": 0,
+    "w": 1560,
+    "h": 1380,
+    "ss": 2,
+    "samples": 96,
+    "res": 1536,
+    "radius": 12,
+    "head": true,
+    "span": 16.5,
+    "at": [
+      0,
+      22.49,
+      0
+    ],
+    "eye": [
+      0,
+      0.022,
+      1
+    ]
+  },
+  "joy": {
+    "face": "joy",
+    "yaw": 0,
+    "w": 1560,
+    "h": 1380,
+    "ss": 2,
+    "samples": 96,
+    "res": 1536,
+    "radius": 12,
+    "head": true,
+    "span": 16.5,
+    "at": [
+      0,
+      22.49,
+      0
+    ],
+    "eye": [
+      0,
+      0.022,
+      1
+    ]
+  },
+  "sprite": {
+    "w": 1596,
+    "h": 1380,
+    "ss": 2,
+    "samples": 96,
+    "res": 1536,
+    "pose": "sprite",
+    "sprite": {
+      "tilt": 2,
+      "left": 34,
+      "right": 45,
+      "wave": 6
+    },
+    "at": [
+      0,
+      2.056,
+      0
+    ],
+    "span": 5.21
+  },
+  "palm": {
+    "w": 2880,
+    "h": 1760,
+    "ss": 2,
+    "samples": 108,
+    "res": 2048,
+    "yaw": 33,
+    "pose": "hold",
+    "at": [
+      2.93,
+      20.62,
+      0
+    ],
+    "span": 18.52,
+    "eye": [
+      0,
+      -0.021,
+      1
+    ],
+    "sprite": {
+      "tilt": 8,
+      "left": 34,
+      "right": 49,
+      "wave": 18
+    }
+  },
+  "clay-check": {
+    "w": 1416,
+    "h": 1800,
+    "ss": 2,
+    "samples": 72,
+    "res": 1536,
+    "yaw": 31,
+    "span": 31.5,
+    "gray": true
+  },
+  "sprite-wave": {
+    "w": 1596,
+    "h": 1380,
+    "ss": 2,
+    "samples": 96,
+    "res": 1536,
+    "pose": "sprite",
+    "sprite": {
+      "tilt": -6,
+      "left": 48,
+      "right": 30,
+      "wave": 38,
+      "squish": 0.04,
+      "kick": [
+        0.7,
+        0
+      ]
+    },
+    "at": [
+      0,
+      2.056,
+      0
+    ],
+    "span": 5.21,
+    "yaw": 32
+  },
+  "sprite-side": {
+    "w": 1596,
+    "h": 1380,
+    "ss": 2,
+    "samples": 96,
+    "res": 1536,
+    "pose": "sprite",
+    "sprite": {
+      "tilt": 3,
+      "left": 36,
+      "right": 56,
+      "wave": -24
+    },
+    "at": [
+      0,
+      2.056,
+      0
+    ],
+    "span": 5.21,
+    "yaw": -90
+  }
+}

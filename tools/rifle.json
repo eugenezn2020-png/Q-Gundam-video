@@ -1,0 +1,84 @@
+{
+  "out/rig/rifle/profile.png": {
+    "prop": "rifle",
+    "w": 2048,
+    "h": 1024,
+    "yaw": 0,
+    "eye": [
+      0,
+      0.015,
+      1
+    ],
+    "span": 8.95,
+    "samples": 82,
+    "res": 2048
+  },
+  "out/rig/rifle/beauty.png": {
+    "prop": "rifle",
+    "w": 2160,
+    "h": 1040,
+    "yaw": -21,
+    "eye": [
+      0,
+      0.215,
+      1
+    ],
+    "span": 8.6,
+    "bank": 4,
+    "samples": 80,
+    "res": 2048,
+    "at": [
+      0,
+      3.75,
+      0
+    ]
+  },
+  "out/rig/rifle/back.png": {
+    "motion": true,
+    "fixed": true,
+    "study": true,
+    "frame": 350,
+    "w": 720,
+    "h": 580,
+    "ss": 2,
+    "samples": 68,
+    "res": 2048,
+    "yaw": 172,
+    "center": 16.5,
+    "span": 23,
+    "offset": 0,
+    "rise": 0.08
+  },
+  "out/rig/rifle/reach.png": {
+    "motion": true,
+    "fixed": true,
+    "study": true,
+    "frame": 390,
+    "w": 720,
+    "h": 580,
+    "ss": 2,
+    "samples": 68,
+    "res": 2048,
+    "yaw": 115,
+    "center": 15.95,
+    "span": 22.6,
+    "offset": 0,
+    "rise": 0.12
+  },
+  "out/rig/rifle/aim.png": {
+    "motion": true,
+    "fixed": true,
+    "study": true,
+    "frame": 432,
+    "w": 720,
+    "h": 580,
+    "ss": 2,
+    "samples": 68,
+    "res": 2048,
+    "yaw": -10,
+    "center": 16.35,
+    "span": 22,
+    "offset": -0.15,
+    "rise": 0.09
+  }
+}

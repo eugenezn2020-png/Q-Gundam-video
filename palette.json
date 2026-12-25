@@ -1,0 +1,127 @@
+{
+  "source": "reference/gmini_sheet.png",
+  "sha256": "d2223153e71a376023fb4d27eabd76651f72077a83fce5d21ad66191f0f9080e",
+  "encoding": "sRGB assumed for untagged RGB, 8 bits per channel",
+  "method": "33x33 native pixels at center_px (top-left origin, zero indexed), channel medians. center_rgb is the raw center pixel.",
+  "colors": {
+    "Armor White": {
+      "hex": "#F0DCC2",
+      "rgb": [
+        240,
+        220,
+        194
+      ],
+      "center_px": [
+        91,
+        1333
+      ],
+      "center_rgb": [
+        240,
+        218,
+        193
+      ]
+    },
+    "Cobalt Blue": {
+      "hex": "#234E9E",
+      "rgb": [
+        35,
+        78,
+        158
+      ],
+      "center_px": [
+        250,
+        1333
+      ],
+      "center_rgb": [
+        35,
+        78,
+        159
+      ]
+    },
+    "Signal Red": {
+      "hex": "#E0251A",
+      "rgb": [
+        224,
+        37,
+        26
+      ],
+      "center_px": [
+        407,
+        1333
+      ],
+      "center_rgb": [
+        224,
+        36,
+        26
+      ]
+    },
+    "Soft Yellow": {
+      "hex": "#FEC12A",
+      "rgb": [
+        254,
+        193,
+        42
+      ],
+      "center_px": [
+        562,
+        1333
+      ],
+      "center_rgb": [
+        253,
+        193,
+        42
+      ]
+    },
+    "Graphite": {
+      "hex": "#3F464C",
+      "rgb": [
+        63,
+        70,
+        76
+      ],
+      "center_px": [
+        717,
+        1333
+      ],
+      "center_rgb": [
+        64,
+        71,
+        78
+      ]
+    },
+    "Dusty Brown": {
+      "hex": "#885537",
+      "rgb": [
+        136,
+        85,
+        55
+      ],
+      "center_px": [
+        872,
+        1333
+      ],
+      "center_rgb": [
+        137,
+        85,
+        56
+      ]
+    },
+    "Mint Blue": {
+      "hex": "#B0EECB",
+      "rgb": [
+        176,
+        238,
+        203
+      ],
+      "center_px": [
+        1031,
+        1333
+      ],
+      "center_rgb": [
+        176,
+        237,
+        203
+      ]
+    }
+  }
+}
